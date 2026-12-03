@@ -1,0 +1,34 @@
+{
+  "hash": "ea39e125",
+  "configHash": "9de8d7ba",
+  "lockfileHash": "6211405b",
+  "browserHash": "f3ec1008",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "fd420fd2",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "13a1eaf5",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "a937b3df",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-OXXRVVTR": {
+      "file": "chunk-OXXRVVTR.js"
+    },
+    "chunk-VKKTKCM2": {
+      "file": "chunk-VKKTKCM2.js"
+    }
+  }
+}
